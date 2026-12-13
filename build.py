@@ -17,7 +17,7 @@ if os.path.exists(_n):
                 _i.update(_notas.get(_i.get("id"), {}))
 
 PROF = len(sys.argv) > 1 and sys.argv[1] == "professor"
-VERSAO_PROF = 1
+VERSAO_PROF = 2
 CURSO = "Liderar na Complexidade"
 TURMA = "CAIXA · VIGOV · Turma dos Grupos de Trabalho"
 CSS = open(os.path.join(RAIZ, "src", "estilo.css"), encoding="utf-8").read()
