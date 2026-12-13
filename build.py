@@ -266,6 +266,8 @@ else:
         shutil.copy(os.path.join(RAIZ, "src", "fonts", f), os.path.join(D, "fonts", f))
     shutil.copy(os.path.join(RAIZ, "src", "logo-gt-mark.png"), D)
     shutil.copytree(os.path.join(RAIZ, "src", "img"), os.path.join(D, "img"))
+    if os.path.isdir(os.path.join(RAIZ, "src", "miro")):
+        shutil.copytree(os.path.join(RAIZ, "src", "miro"), os.path.join(D, "miro"))
     if os.listdir(os.path.join(RAIZ, "src", "materiais")):
         shutil.copytree(os.path.join(RAIZ, "src", "materiais"), os.path.join(D, "materiais"), ignore=shutil.ignore_patterns(".gitkeep"))
     open(os.path.join(D, ".nojekyll"), "w").close()
