@@ -1,0 +1,1161 @@
+{
+ "caminho": [
+  [
+   1,
+   "Prontidão da solução",
+   "Encontro 1",
+   "#4D4E8A",
+   "Nível da entrega e próxima prova",
+   "e1.html#e1-b1",
+   "rocket"
+  ],
+  [
+   2,
+   "Proposta de valor",
+   "Encontros 1 e 2",
+   "#2F6B6F",
+   "Perfil, mapa, teste e frase",
+   "e1.html#e1-b2",
+   "target"
+  ],
+  [
+   3,
+   "Quadro do Experimento",
+   "Encontro 2",
+   "#B5781E",
+   "Hipótese, MVP e critério",
+   "e2.html#e2-b2",
+   "flask-conical"
+  ],
+  [
+   4,
+   "Módulo escolhido",
+   "Encontro 2",
+   "#B04A1C",
+   "O tema votado, aplicado ao GT",
+   "e2.html#e2-b3",
+   "compass"
+  ],
+  [
+   5,
+   "Plano de aplicação",
+   "Encontro 2",
+   "#1F7A7A",
+   "Próximo passo, com responsável e data",
+   "e2.html#e2-b4",
+   "footprints"
+  ]
+ ],
+ "encontros": [
+  {
+   "n": 1,
+   "tom": "#4D4E8A",
+   "data": "14h às 17h, horário de Brasília",
+   "miro": "",
+   "titulo": "Prontidão da solução e <em>proposta de valor</em>",
+   "lede": "Os nove níveis de prontidão de uma entrega, a régua das provas, o perfil do cliente e o mapa de valor. No fim, a turma escolhe o módulo do Encontro 2.",
+   "capaz": [
+    "Situar a entrega do GT num dos nove níveis, pela primeira prova que ainda falta.",
+    "Definir a próxima prova da entrega do GT.",
+    "Descrever o cliente da entrega em tarefas, dores e ganhos.",
+    "Relacionar cada produto, aliviador e criador de ganho a uma necessidade do cliente."
+   ],
+   "blocos": [
+    {
+     "id": "e1-b0",
+     "num": "00",
+     "nome": "Abertura",
+     "tom": "#4A3F37",
+     "titulo": "O que o seu GT precisa <em>entregar</em>",
+     "pergunta": "Que entrega do seu GT precisa estar de pé até 31 de dezembro?",
+     "constroi": "A entrega do GT, em uma linha",
+     "itens": [
+      {
+       "t": "atividade",
+       "id": "e1-a0",
+       "titulo": "Antes de começar: a entrega do seu GT",
+       "tempo": "8 min",
+       "area": "",
+       "passos": [
+        "<b>Escrevam</b> no chat, em uma linha, o seu <b>nome</b>, o <b>GT</b> em que você está e a <b>entrega</b> que ele precisa deixar pronta.",
+        "<b>Registrem</b> aqui a mesma linha: ela é o material de trabalho dos dois encontros."
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Individualmente, no chat da sala"
+        ],
+        [
+         "Material",
+         "Chat e workbook"
+        ],
+        [
+         "Entrega",
+         "Nome, GT e entrega, em uma linha"
+        ],
+        [
+         "Tempo",
+         "8 minutos"
+        ]
+       ],
+       "exemplo": "<p>Ana, GT de Atendimento, um roteiro único de atendimento aos municípios.</p>",
+       "campos": [
+        {
+         "k": "e1.a0.gt",
+         "rotulo": "O GT",
+         "tipo": "texto",
+         "ph": "GT de Atendimento"
+        },
+        {
+         "k": "e1.a0.entrega",
+         "rotulo": "A Entrega até 31 de Dezembro",
+         "tipo": "area",
+         "linhas": 2,
+         "ph": "Um roteiro único de atendimento aos municípios."
+        }
+       ],
+       "pontos": [
+        "Uma entrega só, em uma linha.",
+        "Quando a entrega ainda não está definida, a dúvida também é ponto de partida: o primeiro bloco ajuda a resolvê-la."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1-b1",
+     "num": "01",
+     "nome": "Prontidão da solução",
+     "tom": "#4D4E8A",
+     "titulo": "Prontidão <em>da solução</em>",
+     "pergunta": "Como saber se uma solução está pronta para chegar a todos?",
+     "constroi": "O nível da entrega e a próxima prova",
+     "capaz": [
+      "Situar uma entrega num dos nove níveis pela primeira prova que falta.",
+      "Relacionar o nível à forma de gerir e à liderança.",
+      "Definir a próxima prova da entrega do seu GT."
+     ],
+     "itens": [
+      {
+       "t": "conceito",
+       "titulo": "De onde vem a teoria: do TRL ao PMRL",
+       "html": "<div class=\"cards3\"><div><b>A origem</b><p>A NASA criou o TRL em 1974 para medir quão madura está uma tecnologia, em nove níveis, antes de ela seguir para uma missão.</p></div><div><b>O PMRL</b><p>A tese de Gino Terentim (2021) estende a régua para soluções e projetos e liga cada nível ao framework Cynefin e à forma de gerir.</p></div><div><b>O que o bloco usa</b><p>Os nove níveis, a pergunta de prova de cada um e a forma de gerir que corresponde a cada nível.</p></div></div><p><b>De onde vem o número.</b> O PMI estima que 9,9% de cada real investido em projetos se perde por desempenho fraco. Boa parte dessa perda nasce de um descompasso: conduzir uma solução ainda incerta como se estivesse pronta, ou continuar testando uma solução já provada.</p>",
+       "fonte": "Mankins, Technology Readiness Levels, NASA (1995); Terentim, tese de doutorado (2021); Snowden e Boone, Harvard Business Review (2007); PMI, Pulse of the Profession (2018)."
+      },
+      {
+       "t": "atividade",
+       "id": "e1-a1",
+       "titulo": "Em grupo: conectem cada nível à sua prova",
+       "tempo": "16 min",
+       "area": "Área 1 · Quadro 1",
+       "passos": [
+        "<b>Definam</b> guardião do tempo, relator e porta-voz da sala <i>2 min</i>",
+        "<b>Arrastem</b> cada pergunta de prova para o nível que ela confirma <i>8 min</i>",
+        "<b>Agrupem</b> os nove níveis em três estágios, com um nome cada <i>4 min</i>",
+        "<b>Combinem</b> o que o porta-voz conta em 30 segundos na volta <i>2 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Grupos de 4 a 5 pessoas, nas salas simultâneas"
+        ],
+        [
+         "Papéis",
+         "Guardião do tempo, relator e porta-voz"
+        ],
+        [
+         "Material",
+         "Quadro 1 · Área 1, no Miro"
+        ],
+        [
+         "Entrega",
+         "Nove níveis com as suas provas, em três estágios"
+        ],
+        [
+         "Tempo",
+         "16 minutos"
+        ]
+       ],
+       "exemplo": "<p>No nível <b>Protótipo</b>, a pergunta “Existe solução concreta para testar?”.</p>",
+       "campos": [
+        {
+         "k": "e1.a1.par",
+         "rotulo": "Cada Pergunta de Prova e o Seu Nível",
+         "tipo": "associar",
+         "opcoes": [
+          "1 · Descoberta",
+          "2 · Protótipo",
+          "3 · Validação",
+          "4 · MVP",
+          "5 · Iteração",
+          "6 · Teste de mercado",
+          "7 · Otimização",
+          "8 · Expansão",
+          "9 · Escala"
+         ],
+         "pares": [
+          [
+           "Existe solução concreta para testar?",
+           "2 · Protótipo"
+          ],
+          [
+           "Serve a muitos sem quebrar?",
+           "7 · Otimização"
+          ],
+          [
+           "Replica em novos contextos?",
+           "8 · Expansão"
+          ],
+          [
+           "A adoção cresce e se sustenta?",
+           "5 · Iteração"
+          ],
+          [
+           "O problema é real e relevante para quem o vive?",
+           "1 · Descoberta"
+          ],
+          [
+           "Torna-se o padrão para todo o público?",
+           "9 · Escala"
+          ],
+          [
+           "Primeiros adeptos usam por escolha?",
+           "4 · MVP"
+          ],
+          [
+           "Testada, ela resolve o problema?",
+           "3 · Validação"
+          ],
+          [
+           "A maioria adota, além dos entusiastas?",
+           "6 · Teste de mercado"
+          ]
+         ]
+        },
+        {
+         "k": "e1.a1.est1",
+         "rotulo": "O Estágio dos Níveis 1 a 3",
+         "tipo": "texto",
+         "ph": "Nome do estágio"
+        },
+        {
+         "k": "e1.a1.est2",
+         "rotulo": "O Estágio dos Níveis 4 a 6",
+         "tipo": "texto",
+         "ph": "Nome do estágio"
+        },
+        {
+         "k": "e1.a1.est3",
+         "rotulo": "O Estágio dos Níveis 7 a 9",
+         "tipo": "texto",
+         "ph": "Nome do estágio"
+        }
+       ],
+       "pontos": [
+        "Cada pergunta de prova confirma um único nível.",
+        "Os três estágios agrupam três níveis cada.",
+        "O porta-voz conta em 30 segundos onde a sala teve dúvida."
+       ]
+      },
+      {
+       "t": "conceito",
+       "titulo": "A forma de gerir em cada estágio",
+       "html": "<div class=\"tabela-w\"><table class=\"tabela tabela--ler\"><thead><tr><th>Estágio</th><th>Níveis</th><th>Forma de gerir</th><th>Framework Cynefin</th><th>Liderança</th></tr></thead><tbody><tr><td data-th=\"Estágio\"><b>Exploração</b></td><td data-th=\"Níveis\">1 a 3</td><td data-th=\"Forma de gerir\">Limite do caos (1); pré-ágil (2 e 3)</td><td data-th=\"Framework Cynefin\">Complexo</td><td data-th=\"Liderança\">Facilitadora</td></tr><tr><td data-th=\"Estágio\"><b>Entrega</b></td><td data-th=\"Níveis\">4 a 6</td><td data-th=\"Forma de gerir\">Ágil (4 e 5); híbrida (6)</td><td data-th=\"Framework Cynefin\">Complexo para complicado</td><td data-th=\"Liderança\">Servidora</td></tr><tr><td data-th=\"Estágio\"><b>Escala</b></td><td data-th=\"Níveis\">7 a 9</td><td data-th=\"Forma de gerir\">Híbrida, quase preditiva (7); preditiva (8); processo previsível (9)</td><td data-th=\"Framework Cynefin\">Complicado para claro</td><td data-th=\"Liderança\">Estratégica</td></tr></tbody></table></div><p><b>Dois erros de estágio.</b> Escalar cedo demais: conduzir como nível 7 uma entrega que está no 3, com plano detalhado, muita gente e pouca prova. Explorar sem fim: repetir pilotos de uma entrega já provada, sem a decisão de ampliar.</p>",
+       "fonte": "Terentim (2021); Snowden e Boone, A Leader's Framework for Decision Making, Harvard Business Review (2007)."
+      },
+      {
+       "t": "regua",
+       "titulo": "A régua de cada prova",
+       "html": "<div class=\"cards3\"><div><b>S · Sim</b><p>Há evidência observável, colhida com quem usa.</p></div><div><b>EP · Em parte</b><p>Evidência parcial ou de poucos casos.</p></div><div><b>N · Não</b><p>A prova não foi feita ou não passou.</p></div><div><b>NS · Não sei</b><p>Conta como não confirmado.</p></div></div><p><b>O nível da entrega é a primeira prova que ainda falta.</b> Prova pulada não conta.</p>"
+      },
+      {
+       "t": "atividade",
+       "id": "e1-a2",
+       "titulo": "Individualmente e em trios: o nível da sua entrega",
+       "tempo": "22 min",
+       "area": "Área 2 · Quadro 1",
+       "perg": "Pensem na entrega do seu GT: o que já está provado e o que ainda é aposta?",
+       "passos": [
+        "<b>Escrevam</b> em <b>Entrega</b> a entrega do GT, em uma linha <i>2 min</i>",
+        "<b>Respondam</b> às nove perguntas com S, EP, N ou NS <i>5 min</i>",
+        "<b>Marquem</b> em <b>Nível</b> a primeira prova que falta <i>2 min</i>",
+        "<b>Em trios, apresentem</b> a ficha: 3 minutos e uma pergunta <i>11 min</i>",
+        "<b>Escrevam</b> em <b>Próxima Prova</b> a evidência a colher <i>2 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Individualmente; depois em trios, nas salas"
+        ],
+        [
+         "Material",
+         "Quadro 1 · Área 2, uma ficha por pessoa"
+        ],
+        [
+         "Entrega",
+         "Ficha com nível, estágio e próxima prova"
+        ],
+        [
+         "Tempo",
+         "22 minutos"
+        ]
+       ],
+       "exemplo": "<p><b>Entrega</b>: conciliação automática da arrecadação do IPTU, no município fictício de Campo Serenil. Prova 1, o problema é real: S, a equipe gasta três dias de conferência manual por fechamento. Prova 2, existe solução para testar: S, um protótipo testado com um mês de dados. Prova 3, testada, ela resolve: N, ainda não houve uso real.</p><p><b>Nível</b> 3, Exploração, gestão pré-ágil. <b>Próxima Prova</b>: piloto de um mês com a equipe de arrecadação, medindo os dias de conciliação.</p><p>Sem entrega definida no GT, usem uma que conheçam de perto. Com dado reservado, usem um nome genérico: no trio, mostrem só o que quiserem.</p>",
+       "campos": [
+        {
+         "k": "e1.a2.entrega",
+         "rotulo": "Entrega",
+         "tipo": "texto",
+         "ph": "A entrega do GT, em uma linha"
+        },
+        {
+         "k": "e1.a2.prov",
+         "rotulo": "As Nove Provas",
+         "tipo": "escolhas",
+         "dica": "S, EP, N ou NS para cada pergunta, pela régua.",
+         "opcoes": [
+          "S",
+          "EP",
+          "N",
+          "NS"
+         ],
+         "itens": [
+          "1 · O problema é real e relevante para quem o vive?",
+          "2 · Existe solução concreta para testar?",
+          "3 · Testada, ela resolve o problema?",
+          "4 · Primeiros adeptos usam por escolha?",
+          "5 · A adoção cresce e se sustenta?",
+          "6 · A maioria adota, além dos entusiastas?",
+          "7 · Serve a muitos sem quebrar?",
+          "8 · Replica em novos contextos?",
+          "9 · Torna-se o padrão para todo o público?"
+         ]
+        },
+        {
+         "k": "e1.a2.nivel",
+         "rotulo": "Nível",
+         "tipo": "escolha",
+         "opcoes": [
+          "1 · Descoberta",
+          "2 · Protótipo",
+          "3 · Validação",
+          "4 · MVP",
+          "5 · Iteração",
+          "6 · Teste de mercado",
+          "7 · Otimização",
+          "8 · Expansão",
+          "9 · Escala"
+         ]
+        },
+        {
+         "k": "e1.a2.estagio",
+         "rotulo": "Estágio",
+         "tipo": "escolha",
+         "opcoes": [
+          "Exploração (níveis 1 a 3)",
+          "Entrega (níveis 4 a 6)",
+          "Escala (níveis 7 a 9)"
+         ]
+        },
+        {
+         "k": "e1.a2.prox",
+         "rotulo": "Próxima Prova",
+         "tipo": "area",
+         "linhas": 2,
+         "ph": "A evidência que a entrega precisa colher, com quem e como medir."
+        },
+        {
+         "k": "e1.a2.trio",
+         "rotulo": "A Pergunta que Ouvi no Trio",
+         "tipo": "area",
+         "linhas": 2
+        }
+       ],
+       "pontos": [
+        "Uma entrega só.",
+        "Evidência observável para cada S.",
+        "O nível na primeira prova que ainda falta.",
+        "Uma próxima prova observável."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1-b2",
+     "num": "02",
+     "nome": "Proposta de valor",
+     "tom": "#2F6B6F",
+     "titulo": "Proposta <em>de valor</em>",
+     "pergunta": "Quem é o cliente da entrega do seu GT, e o que ele tenta resolver?",
+     "constroi": "Perfil do cliente, mapa de valor e lacunas",
+     "capaz": [
+      "Descrever o cliente da entrega em tarefas, dores e ganhos.",
+      "Relacionar cada produto, aliviador e criador a uma necessidade.",
+      "Identificar as lacunas entre o perfil e a entrega."
+     ],
+     "itens": [
+      {
+       "t": "conceito",
+       "titulo": "De onde vem a teoria: Osterwalder e Pigneur",
+       "html": "<div class=\"cards3\"><div><b>Os autores</b><p>Alexander Osterwalder e Yves Pigneur criaram o Business Model Canvas; Osterwalder fundou a Strategyzer.</p></div><div><b>O livro</b><p>Value Proposition Design (2014) apresenta o canvas da proposta de valor: o perfil do cliente e o mapa de valor.</p></div><div><b>O que o bloco usa</b><p>As seis perguntas do canvas, o encaixe entre os dois lados e as características de uma boa proposta.</p></div></div><p><b>De onde vem o número.</b> A CB Insights analisou startups que fecharam: em 42% dos casos, o motivo citado foi a falta de necessidade de mercado. No setor público, o equivalente é a entrega bem feita que ninguém adota.</p>",
+       "fonte": "Osterwalder, Pigneur, Bernarda e Smith, Value Proposition Design, Wiley, 2014 (edição brasileira: Alta Books); CB Insights, The Top 20 Reasons Startups Fail (2014)."
+      },
+      {
+       "t": "conceito",
+       "titulo": "Seis perguntas, dois lados que se encaixam",
+       "html": "<div class=\"tabela-w\"><table class=\"tabela tabela--ler\"><thead><tr><th>Perfil do cliente</th><th>Mapa de valor</th></tr></thead><tbody><tr><td data-th=\"Perfil do cliente\"><b>Tarefas</b>: “O que o cliente tenta fazer, no trabalho ou na vida?”</td><td data-th=\"Mapa de valor\"><b>Produtos e Serviços</b>: “O que a entrega oferece ao cliente?”</td></tr><tr><td data-th=\"Perfil do cliente\"><b>Dores</b>: “O que incomoda, atrasa ou arrisca essas tarefas?”</td><td data-th=\"Mapa de valor\"><b>Aliviadores de Dor</b>: “Como a entrega reduz cada dor?”</td></tr><tr><td data-th=\"Perfil do cliente\"><b>Ganhos</b>: “O que o cliente espera obter, além de concluir a tarefa?”</td><td data-th=\"Mapa de valor\"><b>Criadores de Ganho</b>: “Como a entrega produz cada ganho?”</td></tr></tbody></table></div><p>A leitura começa pelo cliente. Cada linha é um par: um aliviador sem dor correspondente é esforço sem destino. Quando os pares se fecham, há encaixe.</p>",
+       "fonte": "Adaptado de Value Proposition Design (2014)."
+      },
+      {
+       "t": "atividade",
+       "id": "e1-a3",
+       "titulo": "Em grupo: o perfil do cliente da entrega",
+       "tempo": "20 min",
+       "area": "Área 3 · Quadro 1",
+       "perg": "Pensem em quem recebe a entrega do GT: o que essa pessoa tenta fazer num dia comum de trabalho?",
+       "passos": [
+        "<b>Escolham</b> uma entrega e um só <b>Cliente da Entrega</b> <i>3 min</i>",
+        "<b>Listem</b> em <b>Tarefas</b> o que o cliente tenta fazer <i>5 min</i>",
+        "<b>Listem</b> em <b>Dores</b> o que atrapalha essas tarefas <i>5 min</i>",
+        "<b>Listem</b> em <b>Ganhos</b> o que ele espera obter <i>5 min</i>",
+        "<b>Marquem</b> com estrela a tarefa, a dor e o ganho principais <i>2 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Grupos de 4 a 5 pessoas, nas salas simultâneas"
+        ],
+        [
+         "Material",
+         "Quadro 1 · Área 3, no Miro"
+        ],
+        [
+         "Entrega",
+         "Perfil com uma estrela em cada coluna"
+        ],
+        [
+         "Tempo",
+         "20 minutos"
+        ]
+       ],
+       "exemplo": "<p><b>Cliente da Entrega</b>: equipe de arrecadação da Secretaria Municipal de Fazenda de Campo Serenil.</p><p><b>Tarefas</b>: fechar a conciliação diária do IPTU ★; informar a arrecadação ao gabinete. <b>Dores</b>: três dias de conferência manual entre extrato e guias ★; cobrança indevida de quem já pagou. <b>Ganhos</b>: saber no mesmo dia quanto entrou e de quem ★; responder ao gabinete sem pedir prazo.</p>",
+       "campos": [
+        {
+         "k": "e1.a3.cliente",
+         "rotulo": "Cliente da Entrega",
+         "tipo": "texto",
+         "ph": "Um segmento só: aquele cuja dor mais pesa"
+        },
+        {
+         "k": "e1.a3.tarefas",
+         "rotulo": "Tarefas",
+         "tipo": "area",
+         "dica": "O que o cliente tenta fazer ou resolver.",
+         "ph": "Uma tarefa por linha"
+        },
+        {
+         "k": "e1.a3.dores",
+         "rotulo": "Dores",
+         "tipo": "area",
+         "dica": "O que atrapalha, atrasa ou arrisca a tarefa.",
+         "ph": "Uma dor por linha"
+        },
+        {
+         "k": "e1.a3.ganhos",
+         "rotulo": "Ganhos",
+         "tipo": "area",
+         "dica": "O que ele espera obter, também emocional e social.",
+         "ph": "Um ganho por linha"
+        },
+        {
+         "k": "e1.a3.estrelas",
+         "rotulo": "As Três Estrelas",
+         "tipo": "area",
+         "linhas": 2,
+         "ph": "A tarefa, a dor e o ganho principais"
+        }
+       ],
+       "pontos": [
+        "Um segmento só no <b>Cliente da Entrega</b>.",
+        "A tarefa é do cliente, nunca a função da entrega.",
+        "“Falta de sistema” é solução disfarçada de dor.",
+        "Ganho é resultado, não recurso.",
+        "Nenhum post-it descreve a solução: o perfil descreve o cliente."
+       ]
+      },
+      {
+       "t": "atividade",
+       "id": "e1-a4",
+       "titulo": "Em grupo: o mapa de valor da entrega",
+       "tempo": "16 min",
+       "area": "Área 4 · Quadro 1",
+       "passos": [
+        "<b>Retomem</b> as três estrelas do perfil <i>1 min</i>",
+        "<b>Listem</b> <b>Produtos e Serviços</b> <i>4 min</i>",
+        "<b>Escrevam</b> <b>Aliviadores de Dor</b> para cada dor <i>5 min</i>",
+        "<b>Escrevam</b> <b>Criadores de Ganho</b> para cada ganho <i>4 min</i>",
+        "<b>Colem</b> um post-it verde em cada lacuna <i>2 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "O mesmo grupo, nas salas simultâneas"
+        ],
+        [
+         "Material",
+         "Quadro 1 · Área 4, ao lado do perfil"
+        ],
+        [
+         "Entrega",
+         "Mapa de valor ligado ao perfil, com as lacunas em verde"
+        ],
+        [
+         "Tempo",
+         "16 minutos"
+        ]
+       ],
+       "exemplo": "<p><b>Produtos e Serviços</b>: conciliação automática com o retorno bancário; painel diário por tributo. <b>Aliviadores de Dor</b>: guias conferidas sem digitação, no mesmo dia ★; alerta de guia sem imóvel identificado. <b>Criadores de Ganho</b>: total arrecadado por tributo, todo dia ★.</p><p><b>Lacuna</b>, em verde: a cobrança indevida segue sem resposta.</p>",
+       "campos": [
+        {
+         "k": "e1.a4.prod",
+         "rotulo": "Produtos e Serviços",
+         "tipo": "area",
+         "dica": "O que a entrega oferece: serviço, ferramenta, rotina."
+        },
+        {
+         "k": "e1.a4.alivia",
+         "rotulo": "Aliviadores de Dor",
+         "tipo": "area",
+         "dica": "Cada aliviador aponta para uma dor escrita no perfil."
+        },
+        {
+         "k": "e1.a4.cria",
+         "rotulo": "Criadores de Ganho",
+         "tipo": "area",
+         "dica": "Cada criador aponta para um ganho escrito no perfil."
+        },
+        {
+         "k": "e1.a4.lacunas",
+         "rotulo": "Lacunas",
+         "tipo": "area",
+         "linhas": 2,
+         "dica": "Os post-its verdes: necessidades do perfil ainda sem resposta."
+        }
+       ],
+       "pontos": [
+        "Cada aliviador aponta para uma dor do perfil.",
+        "Cada criador aponta para um ganho do perfil.",
+        "Resposta sem necessidade é catálogo; necessidade sem resposta é lacuna.",
+        "A lacuna encontrada hoje é o ponto de partida do experimento no Encontro 2."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1-b3",
+     "num": "04",
+     "nome": "Escolha do módulo",
+     "tom": "#7A4E6D",
+     "titulo": "A turma escolhe <em>o próximo módulo</em>",
+     "pergunta": "Que módulo mais ajuda o seu GT agora?",
+     "constroi": "O módulo do Encontro 2 e a conversa de amanhã no GT",
+     "itens": [
+      {
+       "t": "conceito",
+       "titulo": "Os quatro módulos à escolha",
+       "html": "<div class=\"cards3\"><div><b>Cinco disfunções de um time</b><p>Confiança, conflito produtivo e compromisso no GT. <i>Lencioni, 2002</i></p></div><div><b>Talentos Gallup</b><p>Os talentos de cada pessoa a serviço da entrega. <i>Buckingham e Clifton, 2001</i></p></div><div><b>Framework Cynefin</b><p>A decisão certa para cada tipo de contexto. <i>Snowden e Boone, 2007</i></p></div><div><b>Modelo ADKAR</b><p>A adoção da entrega pelas pessoas, passo a passo. <i>Hiatt, 2006</i></p></div></div>",
+       "fonte": "Lencioni, Os 5 Desafios das Equipes (2002); Buckingham e Clifton, Descubra Seus Pontos Fortes (2001); Snowden e Boone, Harvard Business Review (2007); Hiatt, ADKAR (2006)."
+      },
+      {
+       "t": "atividade",
+       "id": "e1-a5",
+       "titulo": "Individualmente: o módulo do Encontro 2",
+       "tempo": "3 min",
+       "area": "Área 5 · Quadro 1",
+       "passos": [
+        "<b>Leiam</b> os quatro módulos.",
+        "<b>Colem</b> um ponto no módulo que mais ajuda o seu GT agora, na Área 5 do Quadro 1. <i>3 min</i>",
+        "<b>Acompanhem</b> a contagem: o mais votado é o módulo do Encontro 2; em caso de empate, a turma decide de microfone aberto."
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Individualmente"
+        ],
+        [
+         "Material",
+         "Quadro 1 · Área 5, no Miro"
+        ],
+        [
+         "Entrega",
+         "Um voto por pessoa"
+        ],
+        [
+         "Tempo",
+         "3 minutos"
+        ]
+       ],
+       "campos": [
+        {
+         "k": "e1.a5.voto",
+         "rotulo": "O Meu Voto",
+         "tipo": "escolha",
+         "opcoes": [
+          "Cinco disfunções de um time",
+          "Talentos Gallup",
+          "Framework Cynefin",
+          "Modelo ADKAR"
+         ]
+        },
+        {
+         "k": "e1.a5.porque",
+         "rotulo": "Por Que Este Módulo Ajuda o GT",
+         "tipo": "area",
+         "linhas": 2
+        }
+       ]
+      },
+      {
+       "t": "atividade",
+       "id": "e1-a6",
+       "titulo": "Conclusão: a conversa de amanhã no GT",
+       "tempo": "6 min",
+       "area": "",
+       "perg": "Que conversa a ficha PMRL abre amanhã com o seu GT?",
+       "passos": [
+        "<b>Escrevam</b> no chat a conversa que a ficha PMRL abre amanhã com o seu GT.",
+        "<b>Registrem</b> aqui a mesma conversa, com quem e quando.",
+        "<b>Até o Encontro 2</b>: tragam a ficha PMRL e a lacuna da proposta de valor. Elas são o ponto de partida do experimento."
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Individualmente, no chat da sala"
+        ],
+        [
+         "Material",
+         "Chat e workbook"
+        ],
+        [
+         "Entrega",
+         "A conversa de amanhã, com quem e quando"
+        ],
+        [
+         "Tempo",
+         "6 minutos"
+        ]
+       ],
+       "exemplo": "<p>Mostrar ao coordenador que a entrega está no nível 3 e propor um piloto antes de ampliar.</p>",
+       "campos": [
+        {
+         "k": "e1.a6.conversa",
+         "rotulo": "A Conversa de Amanhã no GT",
+         "tipo": "area",
+         "linhas": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "tom": "#B5781E",
+   "data": "14h às 17h, horário de Brasília",
+   "miro": "",
+   "titulo": "Do valor <em>ao experimento</em>",
+   "lede": "O teste e a frase da proposta de valor, o Quadro do Experimento, o módulo escolhido pela turma e o plano de aplicação de cada GT até 31 de dezembro.",
+   "capaz": [
+    "Testar a proposta de valor contra seis características e escrevê-la numa frase.",
+    "Formular um experimento com hipótese, salvaguardas e critério de decisão.",
+    "Aplicar o módulo escolhido pela turma a uma situação real do GT.",
+    "Definir o próximo passo do GT, com responsável e data."
+   ],
+   "blocos": [
+    {
+     "id": "e2-b0",
+     "num": "00",
+     "nome": "Retomada",
+     "tom": "#4A3F37",
+     "titulo": "O que ficou <em>do Encontro 1</em>",
+     "pergunta": "Qual é a primeira prova que ainda falta na entrega do seu GT?",
+     "constroi": "A primeira prova que falta, retomada da ficha",
+     "itens": [
+      {
+       "t": "atividade",
+       "id": "e2-a0",
+       "titulo": "Antes da tela: a primeira prova que falta",
+       "tempo": "3 min",
+       "area": "",
+       "passos": [
+        "<b>Releiam</b> abaixo o que vocês registraram no Encontro 1.",
+        "<b>Escrevam</b> no chat a primeira prova que ainda falta na entrega do seu GT."
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Individualmente, no chat da sala"
+        ],
+        [
+         "Material",
+         "Chat e workbook"
+        ],
+        [
+         "Entrega",
+         "A primeira prova que falta"
+        ],
+        [
+         "Tempo",
+         "3 minutos"
+        ]
+       ],
+       "exemplo": "<p>Nível 3; falta provar, no uso real, que a conciliação automática resolve.</p>",
+       "campos": [
+        {
+         "k": "x.e1ent",
+         "rotulo": "Entrega, no Encontro 1",
+         "tipo": "espelho",
+         "de": "e1.a2.entrega",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "x.e1niv",
+         "rotulo": "Nível",
+         "tipo": "espelho",
+         "de": "e1.a2.nivel",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "x.e1prox",
+         "rotulo": "Próxima Prova",
+         "tipo": "espelho",
+         "de": "e1.a2.prox",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "e2.a0.prova",
+         "rotulo": "A Primeira Prova que Ainda Falta",
+         "tipo": "area",
+         "linhas": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2-b1",
+     "num": "02",
+     "nome": "Proposta de valor",
+     "tom": "#2F6B6F",
+     "titulo": "O teste e a frase <em>da proposta</em>",
+     "pergunta": "Em que característica a proposta da sua sala é mais forte, e em qual é mais frágil?",
+     "constroi": "Seis avaliações e a frase da proposta",
+     "itens": [
+      {
+       "t": "conceito",
+       "titulo": "Seis características de uma boa proposta",
+       "html": "<div class=\"cards3\"><div><b>Poucas necessidades, com excelência</b><p>Atende poucas tarefas, dores e ganhos, e muito bem.</p></div><div><b>As que mais importam</b><p>As tarefas mais importantes, as dores mais severas, os ganhos mais relevantes.</p></div><div><b>No critério do cliente</b><p>Medida pelo que o cliente considera sucesso.</p></div></div><div class=\"cards3\"><div><b>Além do funcional</b><p>Cuida também do emocional e do social.</p></div><div><b>O que ninguém resolve</b><p>Responde a necessidades hoje sem resposta.</p></div><div><b>Melhor que a alternativa</b><p>Supera o jeito atual em pelo menos uma dimensão.</p></div></div><p>Um mapa de valor bem preenchido ainda pode ser uma proposta fraca. O Value Proposition Design lista dez características de uma grande proposta de valor; a oficina usa seis, adaptadas.</p>",
+       "fonte": "Adaptado de Osterwalder, Pigneur, Bernarda e Smith, Value Proposition Design (2014)."
+      },
+      {
+       "t": "atividade",
+       "id": "e2-a1",
+       "titulo": "Em grupo: o teste e a frase da proposta",
+       "tempo": "16 min",
+       "area": "Área 1 · Quadro 2",
+       "perg": "Pensem na proposta da sua sala: em que característica ela é mais forte, e em qual é mais frágil?",
+       "passos": [
+        "<b>Retomem</b> o perfil e o mapa da sala no Quadro 1 <i>2 min</i>",
+        "<b>Avaliem</b> cada característica: Sim, Em parte ou Não <i>6 min</i>",
+        "<b>Escrevam</b> a <b>Frase da Proposta</b> em cinco partes <i>6 min</i>",
+        "<b>Marquem</b> a característica a fortalecer primeiro <i>2 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Os mesmos grupos do Encontro 1, nas salas"
+        ],
+        [
+         "Material",
+         "Quadro 2 · Área 1, ao lado do perfil e do mapa"
+        ],
+        [
+         "Entrega",
+         "Seis avaliações e a frase da proposta"
+        ],
+        [
+         "Tempo",
+         "16 minutos"
+        ]
+       ],
+       "exemplo": "<p><b>Teste</b>: Sim nas características 1, 2, 3 e 6; Em parte no emocional; Não em “O que ninguém resolve”, porque a cobrança indevida segue sem resposta.</p><p><b>Frase da Proposta</b>: A conciliação automática ajuda <b>a equipe de arrecadação de Campo Serenil</b>, que precisa <b>fechar a conciliação diária do IPTU</b>, ao <b>acabar com três dias de conferência manual</b> e <b>mostrar no mesmo dia quanto entrou</b>, com <b>o retorno bancário conciliado automaticamente</b>.</p>",
+       "campos": [
+        {
+         "k": "x.e1cli",
+         "rotulo": "Cliente da Entrega, no Encontro 1",
+         "tipo": "espelho",
+         "de": "e1.a3.cliente",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "x.e1lac",
+         "rotulo": "Lacunas, no Encontro 1",
+         "tipo": "espelho",
+         "de": "e1.a4.lacunas",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "e2.a1.teste",
+         "rotulo": "As Seis Características",
+         "tipo": "escolhas",
+         "opcoes": [
+          "Sim",
+          "Em parte",
+          "Não"
+         ],
+         "itens": [
+          "1 · Poucas necessidades, com excelência",
+          "2 · As que mais importam",
+          "3 · No critério do cliente",
+          "4 · Além do funcional",
+          "5 · O que ninguém resolve",
+          "6 · Melhor que a alternativa"
+         ]
+        },
+        {
+         "k": "e2.a1.evid",
+         "rotulo": "A Evidência de Cada Avaliação",
+         "tipo": "area",
+         "linhas": 3
+        },
+        {
+         "k": "e2.a1.frase",
+         "rotulo": "Frase da Proposta",
+         "tipo": "area",
+         "linhas": 3,
+         "ph": "[A entrega] ajuda [segmento], que precisa [tarefa], ao [aliviar a dor] e [criar o ganho], com [serviço]."
+        },
+        {
+         "k": "e2.a1.fortalecer",
+         "rotulo": "A Característica a Fortalecer Primeiro",
+         "tipo": "escolha",
+         "opcoes": [
+          "Poucas necessidades, com excelência",
+          "As que mais importam",
+          "No critério do cliente",
+          "Além do funcional",
+          "O que ninguém resolve",
+          "Melhor que a alternativa"
+         ]
+        }
+       ],
+       "pontos": [
+        "Uma evidência ao lado de cada avaliação.",
+        "A frase tem as cinco partes: segmento, tarefa, dor aliviada, ganho criado e serviço.",
+        "Uma característica a fortalecer primeiro."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2-b2",
+     "num": "03",
+     "nome": "Quadro do Experimento",
+     "tom": "#B5781E",
+     "titulo": "Quadro <em>do Experimento</em>",
+     "pergunta": "Como testar uma aposta do GT sem arriscar o cidadão, os dados e o orçamento?",
+     "constroi": "Quadro com os sete campos e os três limites",
+     "capaz": [
+      "Formular a hipótese de uma decisão do GT.",
+      "Desenhar um MVP com salvaguardas.",
+      "Definir o critério para ampliar, ajustar ou abandonar."
+     ],
+     "itens": [
+      {
+       "t": "conceito",
+       "titulo": "De onde vem a teoria: Bland e Osterwalder",
+       "html": "<div class=\"cards3\"><div><b>Os autores</b><p>David J. Bland é consultor de inovação e fundador da Precoil; Alexander Osterwalder é cocriador do Business Model Canvas.</p></div><div><b>O livro</b><p>Testing Business Ideas (2019) organiza 44 experimentos para testar se uma ideia é desejável, praticável e viável.</p></div><div><b>O que o bloco usa</b><p>A hipótese, a suposição mais arriscada e o experimento pequeno, com o MVP de Ries (2011) e o framework Cynefin.</p></div></div>",
+       "fonte": "Bland e Osterwalder, Testing Business Ideas, Wiley, 2019; Ries, A Startup Enxuta (2011); Snowden e Boone, Harvard Business Review (2007)."
+      },
+      {
+       "t": "conceito",
+       "titulo": "Os sete campos do Quadro do Experimento",
+       "html": "<div class=\"tabela-w\"><table class=\"tabela tabela--ler\"><thead><tr><th>Campo</th><th>A pergunta</th></tr></thead><tbody><tr><td data-th=\"Campo\"><b>1 · A Decisão</b></td><td data-th=\"A pergunta\">“Qual decisão o GT vai experimentar?” Uma decisão, não um tema.</td></tr><tr><td data-th=\"Campo\"><b>2 · A Hipótese</b></td><td data-th=\"A pergunta\">“Se fizermos __, então __, porque __.”</td></tr><tr><td data-th=\"Campo\"><b>3 · A Suposição Mais Arriscada</b></td><td data-th=\"A pergunta\">“O que precisa ser verdade para a hipótese valer?”</td></tr><tr><td data-th=\"Campo\"><b>4 · O MVP</b></td><td data-th=\"A pergunta\">“Durante __, com __, vamos __ e observar __.”</td></tr><tr><td data-th=\"Campo\"><b>5 · As Salvaguardas</b></td><td data-th=\"A pergunta\">O que protege o cidadão, os dados, as normas e o orçamento durante o teste.</td></tr><tr><td data-th=\"Campo\"><b>6 · Métrica e Critério de Decisão</b></td><td data-th=\"A pergunta\">Um número, e os limites para ampliar, ajustar ou abandonar.</td></tr><tr><td data-th=\"Campo\"><b>7 · A Próxima Iteração</b></td><td data-th=\"A pergunta\">“Data da revisão e quem decide.”</td></tr></tbody></table></div>",
+       "fonte": "Adaptado de Bland e Osterwalder (2019), Ries (2011) e Snowden e Boone (2007)."
+      },
+      {
+       "t": "regua",
+       "titulo": "O critério de decisão vem antes do resultado",
+       "html": "<div class=\"cards3\"><div><b>Ampliar</b><p>O resultado passou do limite combinado: a entrega sobe de nível.</p></div><div><b>Ajustar</b><p>O resultado ficou na faixa do meio: muda o MVP e testa de novo.</p></div><div><b>Abandonar</b><p>O resultado ficou abaixo do limite: a aposta sai, o aprendizado fica.</p></div></div><p><b>Os três limites são escritos antes de o experimento começar.</b></p>"
+      },
+      {
+       "t": "atividade",
+       "id": "e2-a2",
+       "titulo": "Em grupo: o Quadro do Experimento",
+       "tempo": "22 min",
+       "area": "Área 2 · Quadro 2",
+       "perg": "Pensem na lacuna mais arriscada da proposta: que decisão o GT tomaria se soubesse a resposta?",
+       "passos": [
+        "<b>Escrevam</b> <b>A Decisão</b> a experimentar <i>3 min</i>",
+        "<b>Completem</b> <b>A Hipótese</b>: se, então, porque <i>4 min</i>",
+        "<b>Marquem</b> <b>A Suposição Mais Arriscada</b> <i>3 min</i>",
+        "<b>Desenhem</b> <b>O MVP</b> e <b>As Salvaguardas</b> <i>5 min</i>",
+        "<b>Definam</b> a métrica e os três limites <i>5 min</i>",
+        "<b>Escrevam</b> <b>A Próxima Iteração</b>: data e quem decide <i>2 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Os mesmos grupos, nas salas"
+        ],
+        [
+         "Material",
+         "Quadro 2 · Área 2, um quadro por sala"
+        ],
+        [
+         "Entrega",
+         "Quadro com os sete campos e os três limites"
+        ],
+        [
+         "Tempo",
+         "22 minutos"
+        ]
+       ],
+       "exemplo": "<p><b>A Decisão</b>: implantar a conciliação automática em todos os tributos a partir de março. <b>A Hipótese</b>: se conciliarmos automaticamente as guias do IPTU de um mês, então a equipe fechará a conciliação no mesmo dia, porque o retorno bancário chega padronizado. <b>A Suposição Mais Arriscada</b>: a equipe confia no resultado sem conferir à mão.</p><p><b>O MVP</b>: durante 4 semanas, com a equipe de arrecadação, vamos conciliar o IPTU automaticamente e observar quantas guias ainda são conferidas à mão. <b>As Salvaguardas</b>: cidadão, dados e normas; conferência manual mantida em paralelo, por amostra.</p><p><b>Métrica</b>: guias conciliadas sem intervenção (%). Ampliar com 90% ou mais no mesmo dia; ajustar entre 70% e 90%; abandonar abaixo de 70%. <b>A Próxima Iteração</b>: fim da semana 4; decide a Secretária de Fazenda, com a coordenação do GT.</p><p>Se o GT não puder experimentar nada até 31 de dezembro, desenhem o experimento para o primeiro mês de 2027.</p>",
+       "campos": [
+        {
+         "k": "x.e1lac2",
+         "rotulo": "Lacunas, no Encontro 1",
+         "tipo": "espelho",
+         "de": "e1.a4.lacunas",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "e2.a2.decisao",
+         "rotulo": "A Decisão",
+         "tipo": "area",
+         "linhas": 2
+        },
+        {
+         "k": "e2.a2.hipotese",
+         "rotulo": "A Hipótese",
+         "tipo": "area",
+         "ph": "Se fizermos __, então __, porque __."
+        },
+        {
+         "k": "e2.a2.suposicao",
+         "rotulo": "A Suposição Mais Arriscada",
+         "tipo": "area",
+         "linhas": 2
+        },
+        {
+         "k": "e2.a2.mvp",
+         "rotulo": "O MVP",
+         "tipo": "area",
+         "ph": "Durante __, com __, vamos __ e observar __."
+        },
+        {
+         "k": "e2.a2.salv",
+         "rotulo": "As Salvaguardas",
+         "tipo": "area",
+         "linhas": 2,
+         "dica": "Cidadão, Dados, Normas, Orçamento."
+        },
+        {
+         "k": "e2.a2.metrica",
+         "rotulo": "Métrica",
+         "tipo": "texto",
+         "ph": "Um número"
+        },
+        {
+         "k": "e2.a2.ampliar",
+         "rotulo": "Ampliar se",
+         "tipo": "texto"
+        },
+        {
+         "k": "e2.a2.ajustar",
+         "rotulo": "Ajustar se",
+         "tipo": "texto"
+        },
+        {
+         "k": "e2.a2.abandonar",
+         "rotulo": "Abandonar se",
+         "tipo": "texto"
+        },
+        {
+         "k": "e2.a2.iteracao",
+         "rotulo": "A Próxima Iteração",
+         "tipo": "texto",
+         "ph": "Data da revisão e quem decide"
+        }
+       ],
+       "pontos": [
+        "Uma decisão, não um tema.",
+        "Hipótese com se, então e porque.",
+        "Métrica com número.",
+        "Os três limites escritos antes de o experimento começar.",
+        "Data da revisão e quem decide."
+       ]
+      },
+      {
+       "t": "atividade",
+       "id": "e2-a3",
+       "titulo": "Conversa: o que o experimento ensinou",
+       "tempo": "5 min",
+       "area": "",
+       "passos": [
+        "<b>O quê?</b> Qual campo do quadro foi o mais difícil de preencher, e por quê?",
+        "<b>E daí?</b> O que muda numa decisão do GT quando o critério vem antes do resultado?",
+        "<b>E agora?</b> Que experimento o GT pode começar antes de 31 de dezembro?"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Toda a turma, de microfone aberto ou no chat"
+        ],
+        [
+         "Entrega",
+         "O experimento que o GT pode começar"
+        ],
+        [
+         "Tempo",
+         "5 minutos"
+        ]
+       ],
+       "campos": [
+        {
+         "k": "e2.a3.agora",
+         "rotulo": "E Agora: o Experimento que o GT Pode Começar",
+         "tipo": "area",
+         "linhas": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2-b3",
+     "num": "04",
+     "nome": "Módulo escolhido",
+     "tom": "#B04A1C",
+     "titulo": "O módulo <em>escolhido pela turma</em>",
+     "pergunta": "Como o módulo escolhido se aplica a uma situação real do GT?",
+     "constroi": "O módulo aplicado ao GT",
+     "itens": [
+      {
+       "t": "conceito",
+       "titulo": "O módulo do Encontro 2",
+       "html": "<p>A turma escolheu o módulo na votação do Encontro 1, entre Cinco disfunções de um time, Talentos Gallup, Framework Cynefin e Modelo ADKAR. Os conceitos, a atividade e o registro do módulo entram nesta seção antes do Encontro 2.</p><div class=\"campo espelho\"><label><b>O Meu Voto, no Encontro 1</b></label><div class=\"espelho__v\" data-espelho=\"e1.a5.voto\" data-vazio=\"Ainda sem registro no Encontro 1.\">Ainda sem registro no Encontro 1.</div></div>"
+      }
+     ]
+    },
+    {
+     "id": "e2-b4",
+     "num": "05",
+     "nome": "Plano de aplicação",
+     "tom": "#1F7A7A",
+     "titulo": "Plano <em>de aplicação</em>",
+     "pergunta": "Qual é o próximo passo do GT que depende de você até 31 de dezembro?",
+     "constroi": "Plano com próximo passo, responsável e data",
+     "itens": [
+      {
+       "t": "atividade",
+       "id": "e2-a4",
+       "titulo": "Individualmente e em trios: o plano de aplicação",
+       "tempo": "13 min",
+       "area": "Área 4 · Quadro 2",
+       "perg": "Pensem nas semanas até 31 de dezembro: qual é o próximo passo do GT que depende de vocês?",
+       "passos": [
+        "<b>Individualmente,</b> completem as cinco linhas <i>3 min</i>",
+        "<b>Escrevam</b> em <b>Próximo Passo</b> verbo, quem e data <i>2 min</i>",
+        "<b>Em trios,</b> 2 minutos e uma pergunta por pessoa <i>8 min</i>"
+       ],
+       "meta": [
+        [
+         "Com quem",
+         "Individualmente; depois em trios, nas salas"
+        ],
+        [
+         "Material",
+         "Quadro 2 · Área 4, um plano por pessoa"
+        ],
+        [
+         "Entrega",
+         "Plano com próximo passo, responsável e data"
+        ],
+        [
+         "Tempo",
+         "13 minutos"
+        ]
+       ],
+       "exemplo": "<p><b>Entrega e Nível</b>: conciliação automática do IPTU, nível 3, Exploração. <b>Próxima Prova</b>: uso real; a conciliação resolve no dia a dia da equipe? <b>Experimento</b>: piloto de 4 semanas com o IPTU; revisão no fim da semana 4. <b>Próximo Passo</b>: apresentar o quadro à Secretária de Fazenda até 18/12 (coordenação do GT). <b>Pedido de Apoio</b>: acesso ao retorno bancário padronizado de janeiro.</p>",
+       "campos": [
+        {
+         "k": "x.e1ent2",
+         "rotulo": "Entrega, no Encontro 1",
+         "tipo": "espelho",
+         "de": "e1.a2.entrega",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "x.e1niv2",
+         "rotulo": "Nível, no Encontro 1",
+         "tipo": "espelho",
+         "de": "e1.a2.nivel",
+         "vazio": "Ainda sem registro no Encontro 1."
+        },
+        {
+         "k": "x.e2dec",
+         "rotulo": "A Decisão do Experimento",
+         "tipo": "espelho",
+         "de": "e2.a2.decisao",
+         "vazio": "Ainda sem registro no Quadro do Experimento."
+        },
+        {
+         "k": "e2.a4.entrega",
+         "rotulo": "Entrega e Nível",
+         "tipo": "texto"
+        },
+        {
+         "k": "e2.a4.prova",
+         "rotulo": "Próxima Prova",
+         "tipo": "area",
+         "linhas": 2
+        },
+        {
+         "k": "e2.a4.exp",
+         "rotulo": "Experimento",
+         "tipo": "area",
+         "linhas": 2
+        },
+        {
+         "k": "e2.a4.passo",
+         "rotulo": "Próximo Passo",
+         "tipo": "area",
+         "linhas": 2,
+         "ph": "Verbo, quem faz e a data"
+        },
+        {
+         "k": "e2.a4.apoio",
+         "rotulo": "Pedido de Apoio",
+         "tipo": "area",
+         "linhas": 2
+        }
+       ],
+       "pontos": [
+        "O próximo passo tem verbo, responsável e data.",
+        "O plano parte da ficha PMRL, da frase da proposta e do Quadro do Experimento.",
+        "O pedido de apoio diz de quem e para quê."
+       ]
+      },
+      {
+       "t": "conceito",
+       "titulo": "Depois do curso",
+       "html": "<p>As dúvidas seguem abertas na Mentoria até o encerramento dos GTs, em 31 de dezembro de 2026. A resposta do Gino Terentim volta para a sua página e para o seu e-mail.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
