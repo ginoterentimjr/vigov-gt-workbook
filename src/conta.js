@@ -5,7 +5,7 @@ function $(s,r){return Array.prototype.slice.call((r||document).querySelectorAll
 function sessao(){try{return JSON.parse(localStorage.getItem(S)||"null")}catch(e){return null}}
 function guardar(o){try{localStorage.setItem(S,JSON.stringify(o))}catch(e){}}
 function limpar(){try{Object.keys(localStorage).forEach(function(k){if(k.indexOf("vigovgt:")===0&&k!==S)localStorage.removeItem(k)})}catch(e){}}
-function sair(){limpar();try{localStorage.removeItem(S)}catch(e){}location.href="index.html"}
+function sair(){limpar();try{localStorage.removeItem(S)}catch(e){}location.href=/^(aula|resultado|trilha)$/.test(document.body.getAttribute("data-pg")||"")?"aula.html":"index.html"}
 function chamar(dados){
   return fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(dados),redirect:"follow"})
     .then(function(r){return r.json()});
@@ -22,7 +22,7 @@ var s=sessao();
 $("[data-conta]").forEach(function(el){
   if(s){el.innerHTML='<span>'+(s.nome?s.nome.split(" ")[0]:s.email)+'</span><button type="button" class="conta__sair">Sair</button>';
     el.querySelector("button").addEventListener("click",sair)}
-  else{el.innerHTML='<a href="index.html">Entrar</a>'}
+  else{el.innerHTML='<a href="'+(/^(aula|resultado|trilha)$/.test(document.body.getAttribute("data-pg")||"")?"aula.html#entrar":"index.html")+'">Entrar</a>'}
 });
 
 // ---------- avisos do menu: respostas não lidas e, para o instrutor, dúvidas aguardando ----------

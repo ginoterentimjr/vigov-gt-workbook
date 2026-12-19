@@ -196,10 +196,11 @@ def menu_encontros():
     return o + "</div></details>"
 
 
-def pagina(titulo, corpo, pg, fontes_css, extra_js=""):
-    nav = "" if PROF else ('<nav class="nav"><a href="index.html">Meu mapa</a>' + menu_encontros() +
-                           '<a href="mentoria.html">Mentoria</a></nav><span class="conta" data-conta></span>')
-    n_enc = int(pg[1:]) if pg.startswith("e") and pg[1:].isdigit() else 0
+def pagina(titulo, corpo, pg, fontes_css, extra_js="", nav=None, rodape=None, enc=None):
+    if nav is None:
+        nav = "" if PROF else ('<nav class="nav"><a href="index.html">Meu mapa</a>' + menu_encontros() +
+                               '<a href="mentoria.html">Mentoria</a></nav><span class="conta" data-conta></span>')
+    n_enc = enc if enc is not None else (int(pg[1:]) if pg.startswith("e") and pg[1:].isdigit() else 0)
     cfg = "" if PROF else f'<script>window.WB={{api:{json.dumps(API)},encontro:{n_enc}}};</script>'
     selo = '<span class="selo-prof">VERSÃO DO PROFESSOR</span>' if PROF else ""
     return f"""<!doctype html>
@@ -209,7 +210,7 @@ def pagina(titulo, corpo, pg, fontes_css, extra_js=""):
 <body data-pg="{pg}">
 <header class="topo"><a class="marca" href="{'#' if PROF else 'index.html'}"><img src="{MARCA}" alt=""><span><b>GINO TERENTIM</b><i>RETHINKING LEARNING</i></span></a>{selo}{nav}</header>
 <main>{corpo}</main>
-<footer class="rodape"><span>{CURSO} · Turma dos Grupos de Trabalho da VIGOV · CAIXA</span><span>Rethinking Learning</span></footer>
+<footer class="rodape"><span>{rodape or (CURSO + " · Turma dos Grupos de Trabalho da VIGOV · CAIXA")}</span><span>Rethinking Learning</span></footer>
 {cfg}<script>{JS}{extra_js}</script></body></html>"""
 
 
@@ -324,8 +325,10 @@ else:
           '<p class="duvidas__msg" data-p-msg aria-live="polite"></p>'
           '<div data-p-quadro hidden><div class="painel__topo"><div class="painel__n"><b data-p-ag>0</b><span>aguardando</span></div><div class="painel__n painel__n--ok"><b data-p-rp>0</b><span>respondidas</span></div>'
           '<div class="painel__f"><button type="button" class="chip-f" data-p-filtro="aguardando">Aguardando</button><button type="button" class="chip-f" data-p-filtro="respondidas">Respondidas</button><button type="button" class="chip-f" data-p-filtro="todas">Todas</button>'
-          '<select data-p-enc><option value="0">Todos os encontros</option>' + "".join(f'<option value="{k}">Encontro {k}</option>' for k in (1, 2)) + '</select></div>'
+          '<select data-p-enc><option value="0">Todos os encontros</option>' + "".join(f'<option value="{k}">Encontro {k}</option>' for k in (1, 2)) + '<option value="3">Aula inaugural</option></select></div>'
           '<div class="painel__h"><span data-p-hora></span><button type="button" class="btn btn--sec" data-p-sair>Sair</button></div></div>'
           '<div data-p-lista></div></div></section>')
     open(os.path.join(D, "painel.html"), "w", encoding="utf-8").write(pagina(f"Painel de dúvidas · {CURSO}", pn, "painel", F, PAINEL_JS))
+    import aula_build
+    aula_build.gerar(sys.modules[__name__], D, F)
     print("site ok")

@@ -1,0 +1,325 @@
+{
+ "aula": {
+  "titulo": "Aula inaugural",
+  "curso": "Liderar na Complexidade",
+  "cliente": "CAIXA · VIGOV · LIDERA 6.0 e Grupos de Trabalho",
+  "data": "21/12/2026",
+  "hora": "10h30 às 12h, horário de Brasília",
+  "inicio": [
+   10,
+   30
+  ],
+  "total": 90,
+  "zoom": "https://us02web.zoom.us/j/84965060216?pwd=anVDtZGfXVpAjX1T0HSMWtNI786CaT.1",
+  "workbook": "treinamento.ginoterentim.com/lidera",
+  "pergunta": "O que uma liderança da Rede Governo precisa para que a equipe decida, experimente e entregue valor ao cliente quando a resposta ainda não existe?",
+  "capaz": [
+   "Relacionar os desafios da própria equipe aos quatro macrotemas do curso",
+   "Comparar os seis módulos pelo que cada um constrói na prática",
+   "Escolher os módulos da sua trilha a partir de um desafio real",
+   "Registrar o que você quer aprender em cada módulo escolhido"
+  ]
+ },
+ "macro": [
+  {
+   "k": "col",
+   "nome": "Colaboração",
+   "tom": "7A4E6D",
+   "ic": "users",
+   "foto": "time.jpg",
+   "pergunta": "Como o time decide, cobra e entrega junto?",
+   "lede": "Times que funcionam e talentos bem distribuídos sustentam todo o resto."
+  },
+  {
+   "k": "dec",
+   "nome": "Decisão",
+   "tom": "35608F",
+   "ic": "compass",
+   "foto": "nevoa.jpg",
+   "pergunta": "Que caminho cada problema pede?",
+   "lede": "Nem toda decisão pede o mesmo método: analisar, testar ou agir."
+  },
+  {
+   "k": "exp",
+   "nome": "Experimentação",
+   "tom": "2F6B6F",
+   "ic": "flask-conical",
+   "foto": "foguete.jpg",
+   "pergunta": "Como provar antes de escalar?",
+   "lede": "Soluções para o cliente governo amadurecem por provas, uma de cada vez."
+  },
+  {
+   "k": "mud",
+   "nome": "Mudança",
+   "tom": "B5781E",
+   "ic": "footprints",
+   "foto": "aves.jpg",
+   "pergunta": "Como a mudança chega a cada pessoa?",
+   "lede": "A mudança acontece pessoa a pessoa, e a liderança age onde está a barreira."
+  }
+ ],
+ "modulos": [
+  {
+   "id": "disfuncoes",
+   "n": 1,
+   "macro": "col",
+   "nome": "Cinco disfunções de um time",
+   "curto": "Cinco disfunções",
+   "ic": "layers",
+   "foto": "time.jpg",
+   "gt": "opcao",
+   "lidera": "opcao",
+   "objetivo": "Avaliar o funcionamento do próprio time e definir como a liderança se posiciona para fortalecê-lo.",
+   "constroi": "O mapa do time e um acordo de trabalho para a equipe",
+   "sinais": [
+    "As reuniões terminam sem decisão, ou com acordos que ninguém cobra.",
+    "O debate de ideias some da reunião e reaparece nos corredores.",
+    "Cada unidade cuida da própria meta, e a meta comum fica sem responsável."
+   ],
+   "elementos": [
+    "Confiança",
+    "Conflito produtivo",
+    "Compromisso",
+    "Responsabilização",
+    "Resultados coletivos"
+   ],
+   "pratica": "Assessment do time, leitura das cinco camadas e role-play com um gerente de outra unidade que reluta em assumir uma meta comum.",
+   "ref": "Lencioni, P. The Five Dysfunctions of a Team. Jossey-Bass, 2002.",
+   "autor": "Patrick Lencioni"
+  },
+  {
+   "id": "talentos",
+   "n": 2,
+   "macro": "col",
+   "nome": "Talentos Gallup",
+   "curto": "Talentos Gallup",
+   "ic": "gem",
+   "foto": "orq.jpg",
+   "gt": "opcao",
+   "lidera": "opcao",
+   "objetivo": "Reconhecer os talentos dominantes da liderança e da equipe e distribuir o trabalho a partir deles.",
+   "constroi": "O mapa de talentos da equipe nos quatro domínios",
+   "sinais": [
+    "Há pessoas muito boas trabalhando longe do que fazem melhor.",
+    "O desenvolvimento da equipe começa sempre pelo que falta.",
+    "As parcerias entre unidades nascem mais da afinidade que da complementaridade."
+   ],
+   "elementos": [
+    "Execução",
+    "Influência",
+    "Relacionamento",
+    "Pensamento estratégico"
+   ],
+   "pratica": "Atividade guiada sobre os 34 temas e os quatro domínios de liderança e o mapa de talentos da equipe.",
+   "ref": "Rath, T.; Conchie, B. Strengths Based Leadership. Gallup Press, 2008.",
+   "autor": "Tom Rath e Barry Conchie, Gallup"
+  },
+  {
+   "id": "cynefin",
+   "n": 3,
+   "macro": "dec",
+   "nome": "Framework Cynefin",
+   "curto": "Framework Cynefin",
+   "ic": "compass",
+   "foto": "nevoa.jpg",
+   "gt": "opcao",
+   "lidera": "fora",
+   "objetivo": "Classificar as decisões da unidade pela natureza do problema e escolher a abordagem adequada a cada uma.",
+   "constroi": "A triagem das decisões reais da unidade",
+   "sinais": [
+    "Problemas novos recebem a mesma receita dos antigos.",
+    "A equipe pede um plano detalhado para o que só se descobre testando.",
+    "A crise chega antes de alguém perceber os sinais."
+   ],
+   "elementos": [
+    "Claro",
+    "Complicado",
+    "Complexo",
+    "Caótico"
+   ],
+   "pratica": "Tipos de problema, os quatro domínios, sinais fracos e role-play com um gestor público que cobra uma solução em validação.",
+   "ref": "Snowden, D. J.; Boone, M. E. A Leader's Framework for Decision Making. Harvard Business Review, 2007.",
+   "autor": "Dave Snowden"
+  },
+  {
+   "id": "pmrl",
+   "n": 4,
+   "macro": "exp",
+   "nome": "Níveis de maturidade PMRL",
+   "curto": "PMRL",
+   "ic": "rocket",
+   "foto": "foguete.jpg",
+   "gt": "fixo",
+   "lidera": "opcao",
+   "objetivo": "Identificar o estágio de cada solução e ajustar a liderança e a abordagem a esse estágio.",
+   "constroi": "O nível de cada solução da unidade e a próxima prova",
+   "sinais": [
+    "Soluções ainda em teste são cobradas como se estivessem prontas.",
+    "A equipe escala antes de provar, ou testa sem fim.",
+    "O ente público pergunta a data de algo que ainda está em validação."
+   ],
+   "elementos": [
+    "Exploração",
+    "Entrega",
+    "Escala"
+   ],
+   "pratica": "As nove decisões em três estágios, a régua de prova e a liderança de cada estágio, aplicadas às soluções da unidade.",
+   "ref": "Terentim, G. PMRL, tese de doutorado, Université de Bordeaux; a partir do TRL da NASA.",
+   "autor": "Gino Terentim"
+  },
+  {
+   "id": "valor",
+   "n": 5,
+   "macro": "exp",
+   "nome": "Proposta de valor",
+   "curto": "Proposta de valor",
+   "ic": "target",
+   "foto": "encaixe.jpg",
+   "gt": "fixo",
+   "lidera": "opcao",
+   "objetivo": "Formular a proposta de valor para um cliente governamental e o experimento que a testa.",
+   "constroi": "A proposta de valor e o Quadro do Experimento",
+   "sinais": [
+    "As ofertas nascem do produto, e o cliente aparece depois.",
+    "Ninguém sabe dizer que dor do ente público a solução alivia.",
+    "O investimento acontece antes de saber se o cliente quer."
+   ],
+   "elementos": [
+    "Tarefas",
+    "Dores",
+    "Ganhos",
+    "Encaixe"
+   ],
+   "pratica": "Perfil do cliente e mapa de valor, jobs to be done, os encaixes e o Quadro do Experimento.",
+   "ref": "Osterwalder, A. et al. Value Proposition Design. Wiley, 2014.",
+   "autor": "Alexander Osterwalder"
+  },
+  {
+   "id": "adkar",
+   "n": 6,
+   "macro": "mud",
+   "nome": "Modelo ADKAR",
+   "curto": "ADKAR",
+   "ic": "footprints",
+   "foto": "aves.jpg",
+   "gt": "opcao",
+   "lidera": "opcao",
+   "objetivo": "Conduzir a mudança com a equipe e planejar a multiplicação na própria unidade.",
+   "constroi": "O plano de mudança e o plano de multiplicação na unidade",
+   "sinais": [
+    "A mudança foi anunciada várias vezes, e a rotina continua a mesma.",
+    "O treinamento aconteceu, e a prática ficou para depois.",
+    "Pessoas experientes questionam a mudança, e a conversa não avança."
+   ],
+   "elementos": [
+    "Consciência",
+    "Desejo",
+    "Conhecimento",
+    "Habilidade",
+    "Reforço"
+   ],
+   "pratica": "Os cinco elementos, a leitura da barreira de cada pessoa e role-play com um empregado experiente que questiona a mudança.",
+   "ref": "Hiatt, J. M. ADKAR: A Model for Change in Business, Government and our Community. Prosci, 2006.",
+   "autor": "Jeffrey Hiatt, Prosci"
+  }
+ ],
+ "regras": {
+  "lidera": {
+   "nome": "LIDERA 6.0",
+   "cor": "F2C94C",
+   "postit": "amarelo",
+   "regra": "Cada pessoa escolhe até três módulos entre cinco. Os mais votados formam a trilha da turma.",
+   "max": 3,
+   "opcoes": [
+    "disfuncoes",
+    "talentos",
+    "pmrl",
+    "valor",
+    "adkar"
+   ],
+   "nota": "O framework Cynefin fica fora desta lista: a turma trabalhou com ele no encontro de 16 de dezembro."
+  },
+  "gt": {
+   "nome": "Grupo de Trabalho (GT)",
+   "cor": "8BC34A",
+   "postit": "verde",
+   "regra": "Proposta de valor e PMRL já estão definidos. Cada pessoa escolhe o terceiro módulo entre quatro.",
+   "max": 1,
+   "fixos": [
+    "valor",
+    "pmrl"
+   ],
+   "opcoes": [
+    "disfuncoes",
+    "talentos",
+    "cynefin",
+    "adkar"
+   ],
+   "nota": "O módulo mais votado completa as seis horas da turma do GT."
+  }
+ },
+ "atividade": {
+  "titulo": "Monte a sua trilha",
+  "minutos": 20,
+  "pedido": "Pensem no desafio que mais vai pedir da sua liderança em 2027: o que a sua equipe precisa aprender primeiro?",
+  "aviso": "Por enquanto, apenas pensem: daqui a pouco, vamos escolher.",
+  "passos": [
+   [
+    4,
+    "Escrevam",
+    "em **Meu Desafio para 2027** o desafio da equipe, em uma ou duas frases."
+   ],
+   [
+    6,
+    "Escolham",
+    "em **Minha Trilha** a turma e os módulos: até três no LIDERA, um no GT."
+   ],
+   [
+    7,
+    "Colem",
+    "no Miro um post-it em cada módulo escolhido, com **O Que Eu Quero Aprender** (amarelo, LIDERA; verde, GT)."
+   ],
+   [
+    3,
+    "Confiram",
+    "o resultado parcial em **Resultado ao Vivo**, no workbook."
+   ]
+  ],
+  "criterios": [
+   [
+    "crosshair",
+    "Parte de um desafio real",
+    "A escolha responde a um desafio concreto da equipe para 2027, e não a um tema da moda."
+   ],
+   [
+    "hammer",
+    "Constrói algo útil",
+    "Cada módulo entrega um instrumento: escolha o que você usaria na semana seguinte ao curso."
+   ],
+   [
+    "layers",
+    "Considera o que a equipe já domina",
+    "Evite o que a equipe já pratica bem; prefira o que ainda falta."
+   ]
+  ],
+  "exemplo": {
+   "papel": "Coordenadora de uma unidade da Rede Governo · LIDERA 6.0",
+   "desafio": "Implantar com três prefeituras uma solução de conciliação de pagamentos que ainda está em teste, com uma equipe nova.",
+   "trilha": [
+    "pmrl",
+    "valor",
+    "disfuncoes"
+   ],
+   "aprender": {
+    "pmrl": "Como explicar ao ente público em que estágio a solução está.",
+    "valor": "Quais dores das prefeituras a solução alivia de fato.",
+    "disfuncoes": "Como criar confiança numa equipe recém-formada."
+   }
+  },
+  "debrief": [
+   "Que módulos apareceram mais na turma e o que chamou a sua atenção no resultado?",
+   "O que essa escolha revela sobre os desafios das lideranças da Rede Governo para 2027?",
+   "Que pergunta você quer trazer pronta para o primeiro encontro do curso?"
+  ]
+ }
+}
